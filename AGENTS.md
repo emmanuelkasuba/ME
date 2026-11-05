@@ -13,7 +13,7 @@ Static personal site: **HTML + CSS + vanilla JS** (no build step). Silver/black,
 | Reading | `essay-*.html`, `testimonial-*.html` | Back bar only (no main nav) |
 | Redirects | `identity.html`, `journey.html`, `contact.html` | → `index.html#…` |
 
-Live projects only in Ventures/footer: [ZUT A+](https://zut-a.vercel.app), [SHD AI](https://smart-digital-care-13.vercel.app), [Volante'](https://volante-2be24.web.app/).
+Live projects only in Ventures/footer: [ZUT A+](https://zut-a.vercel.app), [SHD AI](https://smart-digital-care-13.vercel.app), [Volante Labs](https://www.volante.center), [Noted](https://noted.volante.center).
 
 ---
 

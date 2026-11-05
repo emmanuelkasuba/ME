@@ -25,7 +25,7 @@
         { href: 'index.html#contact', label: 'Contact', dataNav: 'home' },
         { href: 'https://zut-a.vercel.app', label: 'ZUT A+', external: true },
         { href: 'https://smart-digital-care-13.vercel.app', label: 'SHD AI', external: true },
-        { href: 'https://volante-2be24.web.app/', label: "Volante'", external: true },
+        { href: 'https://www.volante.center', label: "Volante'", external: true },
     ];
 
     function renderHeroSocial() {
@@ -92,7 +92,8 @@
                 <ul class="footer-links">
                     <li><a href="https://zut-a.vercel.app" target="_blank" rel="noopener noreferrer">ZUT A+ Club</a></li>
                     <li><a href="https://smart-digital-care-13.vercel.app" target="_blank" rel="noopener noreferrer">Smart Health Digital AI</a></li>
-                    <li><a href="https://volante-2be24.web.app/" target="_blank" rel="noopener noreferrer">Volante'</a></li>
+                    <li><a href="https://www.volante.center" target="_blank" rel="noopener noreferrer">Volante Labs</a></li>
+                    <li><a href="https://noted.volante.center" target="_blank" rel="noopener noreferrer">Noted</a></li>
                 </ul>
             </div>
             <div class="footer-col">

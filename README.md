@@ -68,7 +68,7 @@ Docs: [`AGENTS.md`](AGENTS.md) (for AI agents) · [`SITE-PLAN.md`](SITE-PLAN.md)
 - Skip link, focus-visible, reduced-motion support.
 
 ### Integrations
-- [ZUT A+ Club](https://zut-a.vercel.app) and [Volante'](https://volante-2be24.web.app/) in nav/footer/content.
+- [ZUT A+ Club](https://zut-a.vercel.app) and [Volante Labs](https://www.volante.center) in nav/footer/content; [Noted](https://noted.volante.center) in Ventures/footer.
 - README projects on Home and in footer.
 
 ---
@@ -191,14 +191,15 @@ Defined in `styles.css` `:root`:
 
 ---
 
-## Learning (ZUT — Semester 1, 2026)
+## Learning (ZUT — BSc Cyber Security, Year 2, Semester 2)
 
 | Course | Code |
 |--------|------|
-| Database Systems | BIT 2261 |
-| Biometrics 1 | SEC 2201 |
-| Cryptography | SEC 2210 |
-| Forensic Tools & Techniques | SEC 2230 |
+| Communication and Technical Writing | BIT 1111 |
+| Mathematics | BIT 1120 |
+| Introduction to Information Technology | ICT 1100 |
+| Introduction to Systems Analysis and Design | BIT 1160 |
+| Database Systems (pending) | BIT 2261 |
 
 ---
 
@@ -206,7 +207,8 @@ Defined in `styles.css` `:root`:
 
 - **[ZUT A+ Club](https://zut-a.vercel.app)** — AI & programming at ZUT
 - **[Smart Health Digital AI](https://smart-digital-care-13.vercel.app)** — digital hospital assistant (IMCI, diagnostics, voice AI)
-- **[Volante'](https://volante-2be24.web.app/)** — community through technology
+- **[Volante Labs](https://www.volante.center)** — digital products and creative systems from Zambia
+- **[Noted](https://noted.volante.center)** — free Android app for writing and sharing poems and stories
 
 ---
 

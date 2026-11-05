@@ -25,10 +25,10 @@ Silver/black, Oswald, full-width sections, text-only heroes. Favicons from `IMG_
 | 4 | **Expertise band** | — | Cybersecurity, web security, React, threat hunting |
 | 5 | **Tech stack** | — | C++, Python, SQL, JS, React, etc. |
 | 6 | **Journey** | `#journey` | Short-term / long-term vision |
-| 7 | **Learning band** | — | ZUT Semester 1 2026: BIT 2261, SEC 2201, SEC 2210, SEC 2230; ZUT A+ link |
+| 7 | **Learning band** | — | ZUT BSEC Year 2 Sem 2: BIT 1111, BIT 1120, ICT 1100, BIT 1160, BIT 2261 (pending); ZUT A+ link |
 | 8 | **Milestones** | — | MVPs, pilots, funding, core team |
 | 9 | **Values band** | — | Faith · Security · Craft · Community |
-| 10 | **Ventures** | — | ZUT A+ Club, Smart Health Digital AI, Volante' (live links only) |
+| 10 | **Ventures** | — | ZUT A+ Club, Smart Health Digital AI, Volante Labs, Noted (live links only) |
 | 11 | **Testimonials preview** | — | 3 quotes → detail pages |
 | 12 | **Contact** | `#contact` | Email, phone, ZUT |
 | 13 | **Collaboration band** | — | Email CTA |
