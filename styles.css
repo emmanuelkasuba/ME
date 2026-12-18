@@ -1645,7 +1645,11 @@ html { scroll-behavior: smooth; }
 
 .contact-grid dd { line-height: 1.65; }
 
-.contact-grid dd .text-link { margin-right: 1.25rem; }
+.contact-grid dd .text-link {
+    display: inline-block;
+    white-space: nowrap;
+    margin: 0 1.25rem 0.6rem 0;
+}
 
 /* Social icon that Font Awesome lacks */
 .hero-social svg,
