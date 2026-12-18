@@ -8,7 +8,7 @@ Silver/black, Oswald, full-width sections, text-only heroes. Favicons from `IMG_
 
 | Element | Purpose |
 |--------|---------|
-| **Header** | Logo → `index.html`. Nav: About (`#identity`), Work (`#work`), Thoughts, Testimonials, Contact (`#contact`), ZUT A+, SHD AI, Volante'. Mobile drawer. |
+| **Header** | Logo → `index.html`. Nav: About (`#identity`), Work (`#work`), Thoughts, Testimonials, Contact (`#contact`), ZUT A+, SHD AI (intelligent-health.vercel.app), Volante'. Mobile drawer. |
 | **Favicon** | `favicon.ico`, `assets/favicon-*.png`, `apple-touch-icon.png`. |
 | **Footer** | Injected via `site.js`: brand, home anchors, Thoughts, Testimonials, projects, connect. |
 | **Scripts** | `site.js`, `script.js`. |
@@ -19,21 +19,17 @@ Silver/black, Oswald, full-width sections, text-only heroes. Favicons from `IMG_
 
 | # | Section | Anchor | Content |
 |---|---------|--------|---------|
-| 1 | **Hero** | — | Large left name, ZUT A+ lead, links to #identity, #journey, Thoughts, #contact |
+| 1 | **Hero** | — | Tagline, name, lead, availability; links to #work, email, About, Thoughts; quick facts (`.hero-facts`: based in, builds with, focus, status) |
 | 2 | **Statement band** | — | *Secure tech that actually serves people.* |
-| 3 | **Identity** | `#identity` | Spiritual compass, technical prowess |
-| 4 | **Expertise band** | — | Cybersecurity, web security, React, threat hunting |
-| 5 | **Tech stack** | — | C++, Python, SQL, JS, React, etc. |
+| 3 | **Selected work** | `#work` | Live projects only: Jonda Bus Tours, Noted, St Peter's Anglican Church app. Then **Roles**: SHDAI (intelligent-health.vercel.app), Volante Labs, ZUT A+ Club |
+| 4 | **Expertise band** | — | Cybersecurity, web security, React; stack groups (languages, frontend & mobile, backend & data, tools) |
+| 5 | **Identity** | `#identity` | Spiritual compass, technical prowess |
 | 6 | **Journey** | `#journey` | Short-term / long-term vision |
-| 7 | **Learning band** | — | ZUT BSEC Year 2 Sem 2: BIT 1111, BIT 1120, ICT 1100, BIT 1160, BIT 2261 (pending); ZUT A+ link |
-| 8 | **Milestones** | — | MVPs, pilots, funding, core team |
+| 7 | **Learning band** | — | ZUT coursework; ZUT A+ link |
+| 8 | **Testimonials preview** | — | 3 quotes → detail pages |
 | 9 | **Values band** | — | Faith · Security · Craft · Community |
-| 10 | **Ventures** | — | ZUT A+ Club, Smart Health Digital AI, Volante Labs, Noted (live links only, with Emmanuel's role) |
-| 11 | **Selected work** | `#work` | Jonda Bus Tours, St Peter's Anglican Church app (live projects only) |
-| 12 | **Testimonials preview** | — | 3 quotes → detail pages |
-| 13 | **Contact** | `#contact` | Email, phone, location, availability, GitHub, LinkedIn |
-| 14 | **Collaboration band** | — | Email CTA |
-| 15 | **Footer** | — | Shared |
+| 10 | **Contact** | `#contact` | Email first, then phone, location, availability, GitHub, LinkedIn |
+| 11 | **Footer** | — | Shared |
 
 ---
 

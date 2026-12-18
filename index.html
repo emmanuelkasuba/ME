@@ -42,23 +42,107 @@
     <main id="main">
         <section class="hero hero--home">
             <div id="hero-social-mount" class="hero-social" aria-label="Social profiles"></div>
-            <div class="hero-inner">
-                <p class="tagline">Tech visionary · faith-driven innovator</p>
-                <h1>Emmanuel<br>Kasuba</h1>
-                <p class="lead">Full-stack and mobile developer and cybersecurity student at ZUT, based in Lusaka. I ship production web and mobile apps end to end, and I co-lead the <a href="https://zut-a.vercel.app" target="_blank" rel="noopener" class="text-link">ZUT A+ Club</a>, teaching AI and programming on campus.</p>
-                <p class="lead lead--availability">Open to part-time and entry-level roles in React, mobile and security work.</p>
-                <div class="hero-links">
-                    <a href="#work" class="text-link">Work</a>
-                    <a href="#identity" class="text-link">Identity</a>
-                    <a href="#journey" class="text-link">Journey</a>
-                    <a href="my-essays.html" class="text-link">Thoughts</a>
-                    <a href="#contact" class="text-link">Contact</a>
+            <div class="hero-inner hero-inner--split">
+                <div class="hero-main">
+                    <p class="tagline">Developer · security · Lusaka</p>
+                    <h1>Emmanuel<br>Kasuba</h1>
+                    <p class="lead">Full-stack and mobile developer and cybersecurity student at ZUT, based in Lusaka. I ship production web and mobile apps end to end, and I co-lead the <a href="https://zut-a.vercel.app" target="_blank" rel="noopener" class="text-link">ZUT A+ Club</a>, teaching AI and programming on campus.</p>
+                    <p class="lead lead--availability">Open to part-time and entry-level roles in React, mobile and security work.</p>
+                    <div class="hero-links">
+                        <a href="#work" class="text-link text-link--strong">See my work</a>
+                        <a href="mailto:emmanuelkasuba2005@gmail.com" class="text-link text-link--strong">Email me</a>
+                        <a href="#identity" class="text-link">About</a>
+                        <a href="my-essays.html" class="text-link">Thoughts</a>
+                    </div>
                 </div>
+                <dl class="hero-facts" aria-label="At a glance">
+                    <div><dt>Based in</dt><dd>Lusaka, Zambia · UTC+2</dd></div>
+                    <div><dt>Builds with</dt><dd>React · React Native · Next.js · Supabase</dd></div>
+                    <div><dt>Focus</dt><dd>Web app security · auth · secure coding</dd></div>
+                    <div><dt>Status</dt><dd>Open to part-time &amp; entry-level roles</dd></div>
+                </dl>
             </div>
         </section>
 
         <section class="section-band">
             <p class="statement-lead reveal">Secure tech that actually serves people.</p>
+        </section>
+
+        <section id="work" class="section-full page-section">
+            <div class="section-intro reveal">
+                <h2>Work</h2>
+                <p class="subtitle">Live products and client builds. Client code is private, and I'm happy to walk you through it on a call.</p>
+            </div>
+            <ul class="work-list reveal">
+                <li class="work-item">
+                    <p class="work-kicker">Client build · Live</p>
+                    <div class="work-body">
+                        <h3><a href="https://www.jondabustours.com" target="_blank" rel="noopener noreferrer">Jonda Bus Tours</a></h3>
+                        <p>Coach booking, e-ticketing, point-of-sale and fleet admin platform for a Zambian bus company, built over six months with more than a hundred merged pull requests.</p>
+                        <p class="work-meta">TypeScript · React/Vite · Supabase</p>
+                    </div>
+                </li>
+                <li class="work-item">
+                    <p class="work-kicker">Product · Live on Google Play</p>
+                    <div class="work-body">
+                        <h3><a href="https://noted.volante.center" target="_blank" rel="noopener noreferrer">Noted</a></h3>
+                        <p>A free Android app by Volante Labs for drafting, publishing, and getting feedback on poems and stories. I led the build and a security hardening pass on its database rules.</p>
+                        <p class="work-meta">Expo · Next.js · Supabase · admin panel</p>
+                    </div>
+                </li>
+                <li class="work-item">
+                    <p class="work-kicker">Client build · Live</p>
+                    <div class="work-body">
+                        <h3>St Peter's Anglican Church app</h3>
+                        <p>A parish web app for St Peter's Anglican Church in Lusaka, live since October 2026, with member login, roles and content management.</p>
+                        <p class="work-meta">Web app · auth &amp; roles</p>
+                    </div>
+                </li>
+            </ul>
+
+            <div class="section-intro section-intro--sub reveal">
+                <h2>Roles</h2>
+                <p class="subtitle">Where I build, research and teach</p>
+            </div>
+            <ul class="work-list reveal">
+                <li class="work-item">
+                    <p class="work-kicker">AI researcher · head of cybersecurity</p>
+                    <div class="work-body">
+                        <h3><a href="https://intelligent-health.vercel.app" target="_blank" rel="noopener noreferrer">Smart Health Digital AI</a></h3>
+                        <p>A child-health platform that helps Zambian parents recognise when to seek care, and helps health workers follow WHO/UNICEF guidance, even offline. I work on retrieval-augmented AI and security architecture.</p>
+                    </div>
+                </li>
+                <li class="work-item">
+                    <p class="work-kicker">Founder</p>
+                    <div class="work-body">
+                        <h3><a href="https://www.volante.center" target="_blank" rel="noopener noreferrer">Volante Labs</a></h3>
+                        <p>Digital products and creative systems from Zambia. I build its client and in-house products, Noted among them.</p>
+                    </div>
+                </li>
+                <li class="work-item">
+                    <p class="work-kicker">Co-lead</p>
+                    <div class="work-body">
+                        <h3><a href="https://zut-a.vercel.app" target="_blank" rel="noopener noreferrer">ZUT A+ Club</a></h3>
+                        <p>Zambia's tech student community at ZUT: AI, programming and peer learning.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <section class="section-band page-section">
+            <div class="section-intro reveal">
+                <h2>Expertise</h2>
+            </div>
+            <div class="prose prose-stacked reveal">
+                <p class="prose-snippet">My work centers on cybersecurity and authentication systems, with a focus on web application security, OWASP practices, and secure coding.</p>
+                <p class="prose-snippet">Every app I ship gets a security-first pass: row-level security on the database, sound auth flows and careful handling of secrets. I invest in threat hunting and defensive automation so products stay trustworthy under real-world pressure.</p>
+            </div>
+            <dl class="stack-groups reveal" aria-label="Tech stack">
+                <div><dt>Languages</dt><dd>TypeScript · JavaScript · Python · SQL · C++</dd></div>
+                <div><dt>Frontend &amp; mobile</dt><dd>React · React Native · Expo · Next.js</dd></div>
+                <div><dt>Backend &amp; data</dt><dd>Node.js · Express · Supabase · PostgreSQL</dd></div>
+                <div><dt>Tools</dt><dd>Git &amp; GitHub · Vercel · Docker basics · Linux · macOS · AI coding tools</dd></div>
+            </dl>
         </section>
 
         <section id="identity" class="section-full page-section">
@@ -73,33 +157,12 @@
                 </div>
                 <div class="text-block">
                     <h3>Technical prowess</h3>
-                    <p class="prose-snippet">I use AI coding tools every day and review what they write critically. I build with TypeScript, React, React Native and Expo, Next.js, Node and Supabase, and I advocate for cyber hygiene and awareness across the communities I serve.</p>
-                    <p class="word-row">React · React Native · Supabase · Cybersecurity</p>
+                    <p class="prose-snippet">I use AI coding tools every day and review what they write critically. I collaborate with discipline, and I advocate for cyber hygiene and awareness across the communities I serve.</p>
                 </div>
             </div>
         </section>
 
-        <section class="section-band page-section">
-            <div class="section-intro reveal">
-                <h2>Expertise</h2>
-            </div>
-            <div class="prose prose-stacked reveal">
-                <p class="prose-snippet">My work centers on cybersecurity and authentication systems, with a focus on web application security, OWASP practices, and secure coding.</p>
-                <p class="prose-snippet">Every app I ship gets a security-first pass: row-level security on the database, sound auth flows and careful handling of secrets.</p>
-                <p class="prose-snippet">I build with React and invest in threat hunting and defensive automation so products stay trustworthy under real-world pressure.</p>
-            </div>
-        </section>
-
-        <section class="section-full page-section">
-            <div class="section-intro reveal">
-                <h2>Tech stack</h2>
-                <p class="subtitle">Tools I use and explore</p>
-            </div>
-            <p class="word-row reveal">TypeScript · JavaScript · React · React Native · Expo · Next.js · Node.js · Express · Supabase · PostgreSQL · Python · SQL · C++</p>
-            <p class="word-row reveal">Git &amp; GitHub · Vercel · Docker basics · Linux · macOS · AI coding tools</p>
-        </section>
-
-        <section id="journey" class="section-full page-section">
+        <section id="journey" class="section-full section-full--tight page-section">
             <div class="section-intro reveal">
                 <h2>Journey</h2>
                 <p class="subtitle">Vision for MVPs, traction, and a Zambian tech empire rooted in cybersecurity and education</p>
@@ -143,61 +206,7 @@
                     <p>Relational design, SQL, and data management — registration pending.</p>
                 </li>
             </ul>
-            <p class="prose-snippet reveal">Earlier coursework covered forensic tools and techniques, cryptography and biometrics.</p>
-            <p class="section-cta reveal"><a href="https://zut-a.vercel.app" target="_blank" rel="noopener" class="text-link">ZUT A+ Club — AI &amp; programming at ZUT</a></p>
-        </section>
-
-        <section class="section-full page-section">
-            <div class="section-intro reveal">
-                <h2>Milestones</h2>
-            </div>
-            <p class="prose-snippet reveal">The path runs through MVPs and pilots, toward funding and a core team that can sustain what we build.</p>
-        </section>
-
-        <section class="section-band">
-            <p class="statement-lead reveal">Faith · Security · Craft · Community</p>
-        </section>
-
-        <section class="section-full page-section">
-            <div class="section-intro reveal">
-                <h2>Ventures</h2>
-                <p class="subtitle">Projects building secure, community-centered technology</p>
-            </div>
-            <ul class="text-list reveal">
-                <li>
-                    <h3><a href="https://zut-a.vercel.app" target="_blank" rel="noopener noreferrer">ZUT A+ Club</a></h3>
-                    <p>Zambia's tech student community at ZUT — AI, programming, and peer learning. I co-lead it.</p>
-                </li>
-                <li>
-                    <h3><a href="https://smart-digital-care-13.vercel.app" target="_blank" rel="noopener noreferrer">Smart Health Digital AI</a></h3>
-                    <p>A complete digital hospital assistant — patient AI tools, clinical IMCI workflow, image diagnostics, and voice intelligence on one trusted platform. I work there as AI researcher and head of cybersecurity, on retrieval-augmented AI and security architecture.</p>
-                </li>
-                <li>
-                    <h3><a href="https://www.volante.center" target="_blank" rel="noopener noreferrer">Volante Labs</a></h3>
-                    <p>Digital products and creative systems from Zambia. I founded it, and I build its client and in-house products.</p>
-                </li>
-                <li>
-                    <h3><a href="https://noted.volante.center" target="_blank" rel="noopener noreferrer">Noted</a></h3>
-                    <p>A free Android app by Volante Labs for drafting, publishing, and getting feedback on poems and stories. Live on Google Play, with an Expo mobile app, a Next.js website and an admin panel on Supabase. I led the build and a security hardening pass on its database rules.</p>
-                </li>
-            </ul>
-        </section>
-
-        <section id="work" class="section-band page-section">
-            <div class="section-intro reveal">
-                <h2>Selected work</h2>
-                <p class="subtitle">Live client builds. The code is private, and I'm happy to walk you through it on a call.</p>
-            </div>
-            <ul class="text-list reveal">
-                <li>
-                    <h3><a href="https://www.jondabustours.com" target="_blank" rel="noopener noreferrer">Jonda Bus Tours</a></h3>
-                    <p>Coach booking, e-ticketing, point-of-sale and fleet admin platform for a Zambian bus company, built in TypeScript, React/Vite and Supabase over six months with more than a hundred merged pull requests.</p>
-                </li>
-                <li>
-                    <h3>St Peter's Anglican Church app</h3>
-                    <p>A parish web app for St Peter's Anglican Church in Lusaka, live since October 2026, with member login, roles and content management.</p>
-                </li>
-            </ul>
+            <p class="prose-snippet section-note reveal">Earlier coursework covered forensic tools and techniques, cryptography and biometrics.</p>
         </section>
 
         <section class="section-full page-section">
@@ -222,41 +231,22 @@
             <p class="section-cta reveal"><a href="testimonials.html" class="text-link">All testimonials</a></p>
         </section>
 
+        <section class="section-band">
+            <p class="statement-lead reveal">Faith · Security · Craft · Community</p>
+        </section>
+
         <section id="contact" class="section-full page-section">
             <div class="section-intro reveal">
                 <h2>Contact</h2>
                 <p class="subtitle">Open to part-time and entry-level roles, and to collaborations in secure AI, React web apps, and web application security</p>
             </div>
-            <div class="text-columns reveal">
-                <div class="contact-lines">
-                    <h3>Email</h3>
-                    <p><a href="mailto:emmanuelkasuba2005@gmail.com" class="text-link">emmanuelkasuba2005@gmail.com</a></p>
-                    <h3>Phone</h3>
-                    <p>+260 972 354 969</p>
-                    <p>+260 764 614 356</p>
-                    <h3>Location</h3>
-                    <p>Lusaka, Zambia (UTC+2)</p>
-                    <p>Zambia University College of Technology</p>
-                    <h3>Availability</h3>
-                    <p>Part time, open to an entry-level schedule and rate</p>
-                </div>
-                <div class="contact-lines">
-                    <h3>Reach out</h3>
-                    <p><a href="mailto:emmanuelkasuba2005@gmail.com" class="text-link">Send email</a></p>
-                    <p><a href="https://mail.google.com/mail/?view=cm&fs=1&to=emmanuelkasuba2005@gmail.com" target="_blank" rel="noopener" class="text-link">Open in Gmail</a></p>
-                    <h3>Code</h3>
-                    <p><a href="https://github.com/emmanuelkasuba" target="_blank" rel="noopener noreferrer" class="text-link">GitHub: emmanuelkasuba</a></p>
-                    <p><a href="https://www.linkedin.com/in/emmanuel-kasuba-706949353" target="_blank" rel="noopener noreferrer" class="text-link">LinkedIn</a></p>
-                </div>
-            </div>
-        </section>
-
-        <section class="section-band page-section">
-            <div class="section-intro section-intro--center reveal">
-                <h2>Collaboration</h2>
-                <p class="subtitle">Open to part-time and entry-level roles in React, mobile and web security work</p>
-            </div>
-            <p class="section-cta reveal"><a href="mailto:emmanuelkasuba2005@gmail.com" class="text-link">Email me</a></p>
+            <p class="contact-primary reveal"><a href="mailto:emmanuelkasuba2005@gmail.com">emmanuelkasuba2005@gmail.com</a></p>
+            <dl class="contact-grid reveal">
+                <div><dt>Phone</dt><dd>+260 972 354 969<br>+260 764 614 356</dd></div>
+                <div><dt>Location</dt><dd>Lusaka, Zambia (UTC+2)<br>Zambia University College of Technology</dd></div>
+                <div><dt>Availability</dt><dd>Part time, open to an entry-level schedule and rate</dd></div>
+                <div><dt>Elsewhere</dt><dd><a href="https://github.com/emmanuelkasuba" target="_blank" rel="noopener noreferrer" class="text-link">GitHub</a> <a href="https://www.linkedin.com/in/emmanuel-kasuba-706949353" target="_blank" rel="noopener noreferrer" class="text-link">LinkedIn</a> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=emmanuelkasuba2005@gmail.com" target="_blank" rel="noopener" class="text-link">Open in Gmail</a></dd></div>
+            </dl>
         </section>
     </main>
 

@@ -406,6 +406,7 @@ nav a.nav-external {
 
 #identity,
 #journey,
+#work,
 #contact {
     scroll-margin-top: calc(var(--header-h) + 1.25rem);
 }
@@ -1464,4 +1465,196 @@ nav a.nav-external {
         padding-left: 0;
         padding-right: 0;
     }
+}
+
+/* ---------- December 2026 refresh: hero facts, work list, stack, contact ---------- */
+html { scroll-behavior: smooth; }
+
+.text-link--strong {
+    font-weight: 500;
+    border-bottom-width: 2px;
+    border-bottom-color: var(--black);
+}
+
+.hero-inner--split {
+    max-width: none;
+    display: grid;
+    gap: clamp(2.5rem, 5vw, 4rem);
+}
+
+.hero-main { max-width: var(--max-wide); }
+
+.hero-facts {
+    display: grid;
+    gap: 1.25rem;
+    max-width: 22rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.18);
+}
+
+.hero-facts dt,
+.stack-groups dt,
+.contact-grid dt,
+.work-kicker {
+    font-size: 0.72rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: var(--muted);
+    margin-bottom: 0.3rem;
+}
+
+.hero-facts dd {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.45;
+}
+
+@media (min-width: 1024px) {
+    .hero-inner--split {
+        grid-template-columns: minmax(0, 1fr) 20rem;
+        align-items: end;
+    }
+    .hero-facts {
+        justify-self: end;
+        margin-bottom: 0.4rem;
+    }
+}
+
+/* Work list: kicker on the left, content on the right */
+.work-list {
+    list-style: none;
+    max-width: 64rem;
+}
+
+.work-item {
+    display: grid;
+    gap: 0.5rem 2.5rem;
+    padding: 2.25rem 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.14);
+}
+
+.work-item:last-child { border-bottom: 1px solid rgba(0, 0, 0, 0.14); }
+
+.work-kicker { margin: 0.35rem 0 0; }
+
+.work-body h3 {
+    font-size: clamp(1.4rem, 1.1rem + 1vw, 1.9rem);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    line-height: 1.15;
+    margin-bottom: 0.6rem;
+}
+
+.work-body h3 a {
+    text-decoration: none;
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size var(--ease);
+}
+
+.work-body h3 a::after {
+    content: '\2197';
+    display: inline-block;
+    margin-left: 0.4em;
+    font-size: 0.6em;
+    vertical-align: 0.35em;
+    opacity: 0.5;
+    transition: transform var(--ease), opacity var(--ease);
+}
+
+.work-body h3 a:hover { background-size: 100% 1px; }
+.work-body h3 a:hover::after { transform: translate(2px, -2px); opacity: 1; }
+
+.work-body p {
+    max-width: 40rem;
+    line-height: 1.7;
+}
+
+.work-meta {
+    margin-top: 0.85rem;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: var(--muted);
+}
+
+@media (min-width: 769px) {
+    .work-item { grid-template-columns: 14rem minmax(0, 1fr); }
+}
+
+.section-intro--sub {
+    margin-top: clamp(64px, 9vw, 104px);
+    margin-bottom: clamp(32px, 5vw, 48px);
+}
+
+.section-intro--sub h2 { font-size: clamp(1.4rem, 3vw, 2rem); }
+
+.section-full--tight { padding-top: 0; }
+
+/* Stack groups in the dark Expertise band */
+.stack-groups {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem clamp(2rem, 4vw, 3.5rem);
+    max-width: 64rem;
+    margin-top: clamp(48px, 7vw, 72px);
+    padding-top: 2rem;
+    border-top: 1px solid var(--line-on-dark);
+}
+
+.section-band .stack-groups dt { color: var(--muted-on-dark); }
+
+.stack-groups dd {
+    color: var(--silver);
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.section-note {
+    margin-top: 2rem;
+    opacity: 0.8;
+}
+
+/* Contact */
+.contact-primary {
+    margin-bottom: clamp(40px, 6vw, 56px);
+}
+
+.contact-primary a {
+    font-size: clamp(1.35rem, 0.9rem + 2.4vw, 2.6rem);
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    text-decoration: none;
+    border-bottom: 2px solid var(--black);
+    overflow-wrap: anywhere;
+    transition: opacity var(--ease);
+}
+
+.contact-primary a:hover { opacity: 0.6; }
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 2rem clamp(2rem, 4vw, 3rem);
+    max-width: 64rem;
+}
+
+.contact-grid dd { line-height: 1.65; }
+
+.contact-grid dd .text-link { margin-right: 1.25rem; }
+
+/* Social icon that Font Awesome lacks */
+.hero-social svg,
+.footer-social svg {
+    width: 1em;
+    height: 1em;
+    fill: currentColor;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
 }

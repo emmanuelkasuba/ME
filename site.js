@@ -14,7 +14,7 @@
         { href: 'https://www.linkedin.com/in/emmanuel-kasuba-706949353', label: 'LinkedIn', icon: 'fa-brands fa-linkedin-in' },
         { href: 'https://www.instagram.com/unoffically_b.i.geeee/', label: 'Instagram', icon: 'fa-brands fa-instagram' },
         { href: 'https://pin.it/hN1DoKaCJ', label: 'Pinterest', icon: 'fa-brands fa-pinterest' },
-        { href: 'https://substack.com/@emmanuelkasuba', label: 'Substack', icon: 'fa-brands fa-substack' },
+        { href: 'https://substack.com/@emmanuelkasuba', label: 'Substack', svg: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.54 8.25H1.46V5.4h21.08v2.85zM1.46 10.8v13.2L12 18.12 22.54 24V10.8H1.46zM22.54 0H1.46v2.85h21.08V0z"/></svg>' },
         { href: 'https://github.com/emmanuelkasuba', label: 'GitHub', icon: 'fa-brands fa-github' },
     ];
 
@@ -25,7 +25,7 @@
         { href: 'testimonials.html', label: 'Testimonials', dataNav: 'testimonials' },
         { href: 'index.html#contact', label: 'Contact', dataNav: 'home' },
         { href: 'https://zut-a.vercel.app', label: 'ZUT A+', external: true },
-        { href: 'https://smart-digital-care-13.vercel.app', label: 'SHD AI', external: true },
+        { href: 'https://intelligent-health.vercel.app', label: 'SHD AI', external: true },
         { href: 'https://www.volante.center', label: "Volante'", external: true },
     ];
 
@@ -35,7 +35,7 @@
 
         mount.innerHTML = SOCIAL_LINKS.map(
             (s) =>
-                `<a href="${s.href}" target="_blank" rel="noopener noreferrer" aria-label="${s.label}"><i class="${s.icon}" aria-hidden="true"></i></a>`
+                `<a href="${s.href}" target="_blank" rel="noopener noreferrer" aria-label="${s.label}">${s.svg || `<i class="${s.icon}" aria-hidden="true"></i>`}</a>`
         ).join('');
     }
 
@@ -93,7 +93,7 @@
                 <h4 class="footer-heading">Projects</h4>
                 <ul class="footer-links">
                     <li><a href="https://zut-a.vercel.app" target="_blank" rel="noopener noreferrer">ZUT A+ Club</a></li>
-                    <li><a href="https://smart-digital-care-13.vercel.app" target="_blank" rel="noopener noreferrer">Smart Health Digital AI</a></li>
+                    <li><a href="https://intelligent-health.vercel.app" target="_blank" rel="noopener noreferrer">Smart Health Digital AI</a></li>
                     <li><a href="https://www.volante.center" target="_blank" rel="noopener noreferrer">Volante Labs</a></li>
                     <li><a href="https://noted.volante.center" target="_blank" rel="noopener noreferrer">Noted</a></li>
                 </ul>
@@ -109,7 +109,7 @@
                 <div class="social-links footer-social">
                     ${SOCIAL_LINKS.map(
                         (s) =>
-                            `<a href="${s.href}" target="_blank" rel="noopener noreferrer" aria-label="${s.label}"><i class="${s.icon}" aria-hidden="true"></i></a>`
+                            `<a href="${s.href}" target="_blank" rel="noopener noreferrer" aria-label="${s.label}">${s.svg || `<i class="${s.icon}" aria-hidden="true"></i>`}</a>`
                     ).join('')}
                 </div>
             </div>

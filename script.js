@@ -11,7 +11,9 @@ function setActiveNav() {
     const current = getCurrentPageId();
 
     document.querySelectorAll('nav a[data-nav]').forEach((link) => {
-        const active = link.dataset.nav === current;
+        // On the home page, links to sections (#work, #contact...) are set by scroll position instead.
+        const isSectionLink = current === 'home' && link.getAttribute('href').includes('#');
+        const active = !isSectionLink && link.dataset.nav === current;
         link.classList.toggle('active', active);
         if (active) {
             link.setAttribute('aria-current', 'page');
@@ -125,3 +127,31 @@ const revealObserver = new IntersectionObserver(
 );
 
 document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+
+// Home page: highlight the nav link for the section in view.
+(function initSectionSpy() {
+    if (getCurrentPageId() !== 'home') return;
+    const links = [...document.querySelectorAll('nav a[data-nav="home"][href*="#"]')];
+    const byId = new Map(links.map((a) => [a.getAttribute('href').split('#')[1], a]));
+    const sections = [...byId.keys()].map((id) => document.getElementById(id)).filter(Boolean);
+    if (!sections.length) return;
+
+    const setActive = (id) => {
+        links.forEach((a) => {
+            const on = a === byId.get(id);
+            a.classList.toggle('active', on);
+            if (on) a.setAttribute('aria-current', 'location');
+            else a.removeAttribute('aria-current');
+        });
+    };
+
+    const spy = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) setActive(entry.target.id);
+            });
+        },
+        { rootMargin: '-45% 0px -50% 0px' }
+    );
+    sections.forEach((s) => spy.observe(s));
+})();

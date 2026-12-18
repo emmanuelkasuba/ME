@@ -8,12 +8,12 @@ Static personal site: **HTML + CSS + vanilla JS** (no build step). Silver/black,
 
 | Page | File | Role |
 |------|------|------|
-| Home | `index.html` | Single scroll: identity, journey, ventures, selected work, testimonials preview, contact |
+| Home | `index.html` | Single scroll: hero with quick facts, selected work and roles, expertise and stack, identity, journey, testimonials preview, contact |
 | Thoughts | `my-essays.html` | Essay index |
 | Reading | `essay-*.html`, `testimonial-*.html` | Back bar only (no main nav) |
 | Redirects | `identity.html`, `journey.html`, `contact.html` | → `index.html#…` |
 
-Live projects only in Ventures/footer: [ZUT A+](https://zut-a.vercel.app), [SHD AI](https://smart-digital-care-13.vercel.app), [Volante Labs](https://www.volante.center), [Noted](https://noted.volante.center).
+Live projects only in Selected work, Roles and the footer: [ZUT A+](https://zut-a.vercel.app), [SHDAI](https://intelligent-health.vercel.app), [Volante Labs](https://www.volante.center), [Noted](https://noted.volante.center).
 
 ---
 
@@ -23,7 +23,7 @@ Live projects only in Ventures/footer: [ZUT A+](https://zut-a.vercel.app), [SHD 
 2. **Header selector** — Use `#site-header` for fixed chrome only. Never `header { position: fixed }` (breaks article/index headers).
 3. **List pages** — Use `<div class="content-index-header">`, not `<header>`, for index labels.
 4. **Reading pages** — `body.page-reading`, `data-page="thoughts"` or `testimonials`, `.header-reading` with back link.
-5. **Content honesty** — No draft essays on the site. Ventures and the footer list live projects with real URLs only. **Selected work** (`#work`) lists only live client work; link it where the site is public. The site is for the general public too, so never list a project that isn't live. Keep every claim in line with Emmanuel's job applications; don't add metrics he hasn't stated.
+5. **Content honesty** — No draft essays on the site. **Selected work** (`#work`) and its **Roles** list, plus the footer, show live projects with real URLs only; link each one where the site is public. The site is for the general public too, so never list a project that isn't live. Keep every claim in line with Emmanuel's job applications; don't add metrics he hasn't stated.
 
 ---
 
@@ -69,7 +69,7 @@ Pages with `#site-nav-mount`: `index.html`, `my-essays.html`, `testimonials.html
 
 ### New linked venture
 
-1. Add `<li>` under Ventures in `index.html` (title must be a real URL).
+1. Add a `<li class="work-item">` to the Roles (or Selected work) `.work-list` in `index.html`: `.work-kicker` for the role, `.work-body` with a linked `h3` (real URL), one short paragraph and `.work-meta`.
 2. Add link in `site.js` footer Projects block and optionally `NAV_LINKS` if it belongs in nav.
 
 ---
@@ -77,7 +77,9 @@ Pages with `#site-nav-mount`: `index.html`, `my-essays.html`, `testimonials.html
 ## Copy style
 
 - **Short paragraphs** (`.prose-snippet`) on home — avoid `<ul>` for identity/journey blurbs.
-- Section headings: `h2` in `.section-intro`, `h3` in `.text-block`.
+- Section headings: `h2` in `.section-intro`, `h3` in `.text-block` or `.work-body`.
+- Small labelled facts (hero facts, stack, contact) use a `<dl>` (`.hero-facts`, `.stack-groups`, `.contact-grid`) with `dt` as the label.
+- Home nav links with a `#section` are highlighted by scroll position (`initSectionSpy` in `script.js`), not by `data-nav` alone.
 - Links: `.text-link` (underlined uppercase), not buttons.
 
 ---
