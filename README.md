@@ -191,7 +191,7 @@ Defined in `styles.css` `:root`:
 
 ---
 
-## Learning (ZUT — BSc Cyber Security, Year 2, Semester 2)
+## Learning (ZUT — BSc Cyber Security, Year 2, Semester 2 finished, results pending)
 
 | Course | Code |
 |--------|------|
