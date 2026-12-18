@@ -8,7 +8,7 @@ Static personal site: **HTML + CSS + vanilla JS** (no build step). Silver/black,
 
 | Page | File | Role |
 |------|------|------|
-| Home | `index.html` | Single scroll: identity, journey, ventures, testimonials preview, contact |
+| Home | `index.html` | Single scroll: identity, journey, ventures, selected work, testimonials preview, contact |
 | Thoughts | `my-essays.html` | Essay index |
 | Reading | `essay-*.html`, `testimonial-*.html` | Back bar only (no main nav) |
 | Redirects | `identity.html`, `journey.html`, `contact.html` | → `index.html#…` |
@@ -23,7 +23,7 @@ Live projects only in Ventures/footer: [ZUT A+](https://zut-a.vercel.app), [SHD 
 2. **Header selector** — Use `#site-header` for fixed chrome only. Never `header { position: fixed }` (breaks article/index headers).
 3. **List pages** — Use `<div class="content-index-header">`, not `<header>`, for index labels.
 4. **Reading pages** — `body.page-reading`, `data-page="thoughts"` or `testimonials`, `.header-reading` with back link.
-5. **Content honesty** — No draft essays or projects without real URLs on the site.
+5. **Content honesty** — No draft essays on the site. Ventures and the footer list live projects with real URLs only. Shipped client work whose code or site is private goes in **Selected work** (`#work`) as text with no link. Keep every claim in line with Emmanuel's job applications; don't add metrics he hasn't stated.
 
 ---
 
@@ -44,6 +44,7 @@ Live projects only in Ventures/footer: [ZUT A+](https://zut-a.vercel.app), [SHD 
 Injected links (see `NAV_LINKS` in `site.js`):
 
 - About → `index.html#identity` (`data-nav="home"`)
+- Work → `index.html#work` (`data-nav="home"`)
 - Thoughts → `my-essays.html` (`data-nav="thoughts"`)
 - Testimonials → `testimonials.html` (`data-nav="testimonials"`)
 - Contact → `index.html#contact` (`data-nav="home"`)

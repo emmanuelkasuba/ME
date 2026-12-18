@@ -20,6 +20,7 @@
 
     const NAV_LINKS = [
         { href: 'index.html#identity', label: 'About', dataNav: 'home' },
+        { href: 'index.html#work', label: 'Work', dataNav: 'home' },
         { href: 'my-essays.html', label: 'Thoughts', dataNav: 'thoughts' },
         { href: 'testimonials.html', label: 'Testimonials', dataNav: 'testimonials' },
         { href: 'index.html#contact', label: 'Contact', dataNav: 'home' },
@@ -72,7 +73,7 @@
                     <img src="assets/favicon-48.png" alt="Emmanuel Kasuba" width="40" height="40">
                     Emmanuel Kasuba
                 </a>
-                <p class="footer-tagline">Cybersecurity &amp; web application security · ZUT 🇿🇲</p>
+                <p class="footer-tagline">Full-stack &amp; mobile developer · cybersecurity · ZUT 🇿🇲</p>
                 <p class="footer-values">Faith · Security · Craft · Community</p>
                 <blockquote class="footer-quote">"Secure tech that actually serves people."</blockquote>
             </div>
@@ -80,6 +81,7 @@
                 <h4 class="footer-heading">Pages</h4>
                 <ul class="footer-links" role="list">
                     <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#work">Work</a></li>
                     <li><a href="index.html#identity">Identity</a></li>
                     <li><a href="index.html#journey">Journey</a></li>
                     <li><a href="index.html#contact">Contact</a></li>
@@ -101,7 +103,8 @@
                 <ul class="footer-links footer-connect">
                     <li><a href="mailto:emmanuelkasuba2005@gmail.com">emmanuelkasuba2005@gmail.com</a></li>
                     <li>Zambia University College of Technology</li>
-                    <li>Open to secure AI, React apps &amp; web security work</li>
+                    <li>Lusaka, Zambia (UTC+2)</li>
+                    <li>Open to part-time &amp; entry-level roles in React, mobile &amp; security</li>
                 </ul>
                 <div class="social-links footer-social">
                     ${SOCIAL_LINKS.map(

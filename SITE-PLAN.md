@@ -8,7 +8,7 @@ Silver/black, Oswald, full-width sections, text-only heroes. Favicons from `IMG_
 
 | Element | Purpose |
 |--------|---------|
-| **Header** | Logo → `index.html`. Nav: About (`#identity`), Thoughts, Testimonials, Contact (`#contact`), ZUT A+, Volante'. Mobile drawer. |
+| **Header** | Logo → `index.html`. Nav: About (`#identity`), Work (`#work`), Thoughts, Testimonials, Contact (`#contact`), ZUT A+, SHD AI, Volante'. Mobile drawer. |
 | **Favicon** | `favicon.ico`, `assets/favicon-*.png`, `apple-touch-icon.png`. |
 | **Footer** | Injected via `site.js`: brand, home anchors, Thoughts, Testimonials, projects, connect. |
 | **Scripts** | `site.js`, `script.js`. |
@@ -28,11 +28,12 @@ Silver/black, Oswald, full-width sections, text-only heroes. Favicons from `IMG_
 | 7 | **Learning band** | — | ZUT BSEC Year 2 Sem 2: BIT 1111, BIT 1120, ICT 1100, BIT 1160, BIT 2261 (pending); ZUT A+ link |
 | 8 | **Milestones** | — | MVPs, pilots, funding, core team |
 | 9 | **Values band** | — | Faith · Security · Craft · Community |
-| 10 | **Ventures** | — | ZUT A+ Club, Smart Health Digital AI, Volante Labs, Noted (live links only) |
-| 11 | **Testimonials preview** | — | 3 quotes → detail pages |
-| 12 | **Contact** | `#contact` | Email, phone, ZUT |
-| 13 | **Collaboration band** | — | Email CTA |
-| 14 | **Footer** | — | Shared |
+| 10 | **Ventures** | — | ZUT A+ Club, Smart Health Digital AI, Volante Labs, Noted (live links only, with Emmanuel's role) |
+| 11 | **Selected work** | `#work` | Jonda Bus Tours, church apps, Tauka Safaris, Madnachi Ops Hub (private code, no links) |
+| 12 | **Testimonials preview** | — | 3 quotes → detail pages |
+| 13 | **Contact** | `#contact` | Email, phone, location, availability, GitHub, LinkedIn |
+| 14 | **Collaboration band** | — | Email CTA |
+| 15 | **Footer** | — | Shared |
 
 ---
 

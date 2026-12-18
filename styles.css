@@ -321,6 +321,11 @@ nav a.nav-external {
     margin-bottom: 2rem;
 }
 
+.hero--home .lead + .lead--availability {
+    margin-top: -1.25rem;
+    font-weight: 500;
+}
+
 .hero--home .hero-links {
     display: flex;
     flex-wrap: wrap;
