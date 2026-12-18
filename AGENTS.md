@@ -23,7 +23,7 @@ Live projects only in Ventures/footer: [ZUT A+](https://zut-a.vercel.app), [SHD 
 2. **Header selector** — Use `#site-header` for fixed chrome only. Never `header { position: fixed }` (breaks article/index headers).
 3. **List pages** — Use `<div class="content-index-header">`, not `<header>`, for index labels.
 4. **Reading pages** — `body.page-reading`, `data-page="thoughts"` or `testimonials`, `.header-reading` with back link.
-5. **Content honesty** — No draft essays on the site. Ventures and the footer list live projects with real URLs only. Shipped client work whose code or site is private goes in **Selected work** (`#work`) as text with no link. Keep every claim in line with Emmanuel's job applications; don't add metrics he hasn't stated.
+5. **Content honesty** — No draft essays on the site. Ventures and the footer list live projects with real URLs only. **Selected work** (`#work`) lists only live client work; link it where the site is public. The site is for the general public too, so never list a project that isn't live. Keep every claim in line with Emmanuel's job applications; don't add metrics he hasn't stated.
 
 ---
 

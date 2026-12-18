@@ -29,7 +29,7 @@ Silver/black, Oswald, full-width sections, text-only heroes. Favicons from `IMG_
 | 8 | **Milestones** | — | MVPs, pilots, funding, core team |
 | 9 | **Values band** | — | Faith · Security · Craft · Community |
 | 10 | **Ventures** | — | ZUT A+ Club, Smart Health Digital AI, Volante Labs, Noted (live links only, with Emmanuel's role) |
-| 11 | **Selected work** | `#work` | Jonda Bus Tours, church apps, Tauka Safaris, Madnachi Ops Hub (private code, no links) |
+| 11 | **Selected work** | `#work` | Jonda Bus Tours, St Peter's Anglican Church app (live projects only) |
 | 12 | **Testimonials preview** | — | 3 quotes → detail pages |
 | 13 | **Contact** | `#contact` | Email, phone, location, availability, GitHub, LinkedIn |
 | 14 | **Collaboration band** | — | Email CTA |
