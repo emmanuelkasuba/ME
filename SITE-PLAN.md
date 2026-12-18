@@ -25,7 +25,7 @@ Silver/black, Oswald, full-width sections, text-only heroes. Favicons from `IMG_
 | 4 | **Expertise band** | — | Cybersecurity, web security, React; stack groups (languages, frontend & mobile, backend & data, tools) |
 | 5 | **Identity** | `#identity` | Spiritual compass, technical prowess |
 | 6 | **Journey** | `#journey` | Short-term / long-term vision |
-| 7 | **Learning band** | — | ZUT coursework; ZUT A+ link |
+| 7 | **Learning band** | — | Degree and year status only (course list removed until results are out); earlier coursework line |
 | 8 | **Testimonials preview** | — | 3 quotes → detail pages |
 | 9 | **Values band** | — | Faith · Security · Craft · Community |
 | 10 | **Contact** | `#contact` | Email first, then phone, location, availability, GitHub, LinkedIn |

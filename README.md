@@ -193,13 +193,7 @@ Defined in `styles.css` `:root`:
 
 ## Learning (ZUT — BSc Cyber Security, Year 2, Semester 2 finished, results pending)
 
-| Course | Code |
-|--------|------|
-| Communication and Technical Writing | BIT 1111 |
-| Mathematics | BIT 1120 |
-| Introduction to Information Technology | ICT 1100 |
-| Introduction to Systems Analysis and Design | BIT 1160 |
-| Database Systems (pending) | BIT 2261 |
+Course list removed until results are out; Emmanuel will add it back himself.
 
 ---
 
